@@ -1,0 +1,361 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.container {
+  max-width: 1257px;
+  padding: 20px 0;
+  margin: 0 auto;
+}
+
+ul,
+ol {
+  list-style-type: none;
+}
+
+a {
+  text-decoration: none;
+}
+
+/* mulish-200 - latin */
+@font-face {
+  font-display: swap; /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
+  font-family: "Mulish";
+  font-style: normal;
+  font-weight: 200;
+  src: url("../fonts/mulish-v18-latin-200.woff2") format("woff2"); /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+}
+/* mulish-300 - latin */
+@font-face {
+  font-display: swap; /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
+  font-family: "Mulish";
+  font-style: normal;
+  font-weight: 300;
+  src: url("../fonts/mulish-v18-latin-300.woff2") format("woff2"); /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+}
+/* mulish-regular - latin */
+@font-face {
+  font-display: swap; /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
+  font-family: "Mulish";
+  font-style: normal;
+  font-weight: 400;
+  src: url("../fonts/mulish-v18-latin-regular.woff2") format("woff2"); /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+}
+/* mulish-500 - latin */
+@font-face {
+  font-display: swap; /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
+  font-family: "Mulish";
+  font-style: normal;
+  font-weight: 500;
+  src: url("../fonts/mulish-v18-latin-500.woff2") format("woff2"); /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+}
+/* mulish-600 - latin */
+@font-face {
+  font-display: swap; /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
+  font-family: "Mulish";
+  font-style: normal;
+  font-weight: 600;
+  src: url("../fonts/mulish-v18-latin-600.woff2") format("woff2"); /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+}
+/* mulish-700 - latin */
+@font-face {
+  font-display: swap; /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
+  font-family: "Mulish";
+  font-style: normal;
+  font-weight: 700;
+  src: url("../fonts/mulish-v18-latin-700.woff2") format("woff2"); /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+}
+/* mulish-800 - latin */
+@font-face {
+  font-display: swap; /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
+  font-family: "Mulish";
+  font-style: normal;
+  font-weight: 800;
+  src: url("../fonts/mulish-v18-latin-800.woff2") format("woff2"); /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+}
+/* mulish-900 - latin */
+@font-face {
+  font-display: swap; /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
+  font-family: "Mulish";
+  font-style: normal;
+  font-weight: 900;
+  src: url("../fonts/mulish-v18-latin-900.woff2") format("woff2"); /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+}
+
+/* header  */
+
+.header-inner {
+  padding-top: 135px;
+  padding-bottom: 80px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.header-list {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+}
+.header-item-link {
+  font-family: Mulish;
+  font-weight: 400;
+  font-size: 18px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  color: #1f1534;
+  opacity: 50%;
+}
+
+.header-item-link:hover {
+  font-family: Mulish;
+  font-weight: 700;
+  font-size: 18px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  color: #1f1534;
+  opacity: 100%;
+}
+
+/* hero  */
+
+.hero {
+  background-image: url("../img/illustration.svg"), url("../img/element.svg");
+  background-size: 693px 598px, 131px 115px;
+  background-repeat: no-repeat;
+  background-position: calc(50% + 350px), calc(50% - 830px) calc(0%);
+}
+.hero-inner {
+  padding-top: 106px;
+  padding-bottom: 154px;
+}
+.hero-box {
+  max-width: 445px;
+}
+.hero-title {
+  font-family: Mulish;
+  font-weight: 700;
+  font-size: 48px;
+  line-height: 56px;
+  letter-spacing: 0%;
+  color: #000000;
+  margin-bottom: 25px;
+}
+.hero-text {
+  font-family: Mulish;
+  font-weight: 300;
+  font-size: 21px;
+  line-height: 32px;
+  letter-spacing: 0%;
+  color: #7d7987;
+}
+.hero-btn {
+  font-family: Mulish;
+  font-weight: 700;
+  font-size: 18px;
+  line-height: 60px;
+  letter-spacing: 0%;
+  color: #ffffff;
+  border-radius: 55px;
+  border: none;
+  background: #458ff6;
+  padding: 3px 40px 1px;
+  margin-top: 45px;
+}
+
+
+/* service  */
+.service {
+ background-image: url("../img/service-main.img.svg");
+ background-size: 967px 671px;
+ background-repeat: no-repeat;
+ background-position: calc(50% - 400px);
+}
+
+.service-inner {
+  padding-top: 171px;
+  padding-bottom: 162px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.service-title {
+  font-family: Mulish;
+font-weight: 700;
+font-size: 36px;
+leading-trim: NONE;
+line-height: 56px;
+letter-spacing: 0%;
+color: #000000;
+}
+.service-hr {
+  margin-top: 26px;
+  margin-bottom: 33px;
+  width: 56px;
+  height: 4px;
+  color: #000000;
+  background-color: black;
+  /* margin-left: auto;
+  margin-right: auto; */
+}
+.service-text {
+  font-family: Mulish;
+font-weight: 300;
+font-size: 18px;
+leading-trim: NONE;
+line-height: 30px;
+letter-spacing: 0%;
+text-align: center;
+color: #7D7987;
+margin-bottom: 78px;
+max-width: 952px;
+}
+.service-box {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 37px;
+}
+.service-card {
+  box-shadow: 10px 40px 50px 0px #E5E9F666;
+  padding: 40px;
+  border-radius: 20px;
+  max-width: 350px;
+  background-color: #fff;
+}
+.service-img {
+  margin-bottom: 19px;
+}
+.service-card-title {
+  font-family: Mulish;
+font-weight: 700;
+font-size: 24px;
+leading-trim: NONE;
+line-height: 56px;
+letter-spacing: 0%;
+color: #000000;
+}
+.service-card-text {
+  font-family: Mulish;
+font-weight: 300;
+font-size: 16px;
+leading-trim: NONE;
+line-height: 28px;
+letter-spacing: 0%;
+color: #7D7987;
+}
+.service-btn {
+  background-color: #458FF6;
+  border-radius: 55px;
+font-family: Mulish;
+font-weight: 700;
+font-size: 18px;
+leading-trim: NONE;
+line-height: 60px;
+letter-spacing: 0%;
+color: #fff;
+margin-top: 71px;
+padding: 0 51px;
+border: 1px solid #458FF6;
+}
+
+.service-btn:hover {
+font-family: Mulish;
+font-weight: 700;
+font-size: 18px;
+leading-trim: NONE;
+line-height: 60px;
+letter-spacing: 0%;
+color: #458FF6;
+border: 1px solid #458FF6;
+background-color: transparent;
+border-radius: 55px;
+}
+
+/* hero11  */
+
+.hero1 {
+}
+.hero1-inner {
+  max-width: 1219px;
+  border-radius: 24px;
+  background: linear-gradient(208.18deg, #67c3f3 9.05%, #5a98f2 76.74%);
+  padding: 20px;
+  margin: 0 auto;
+}
+.hero1-title {
+  font-family: Mulish;
+  font-weight: 700;
+  font-size: 36px;
+  line-height: 48px;
+  letter-spacing: 0%;
+  color: #ffffff;
+  text-align: center;
+  margin: 61px auto 25px;
+}
+.hero1-left-box {
+  display: flex;
+  align-items: center;
+  gap: 29px;
+  padding-left: 124px;
+}
+.hero1-name {
+  font-family: Mulish;
+  font-weight: 700;
+  font-size: 22px;
+  line-height: 48px;
+  letter-spacing: 0%;
+  color: #ffffff;
+}
+.hero1-img {
+}
+.hero1-namee {
+  font-family: Mulish;
+  font-weight: 700;
+  font-size: 22px;
+  line-height: 48px;
+  letter-spacing: 0%;
+  color: #ffffff;
+}
+.hero1-name-title {
+  font-family: Mulish;
+  font-weight: 400;
+  font-size: 18px;
+  line-height: 48px;
+  letter-spacing: 0%;
+  color: #fff;
+}
+.hero1-right-box {
+  max-width: 420px;
+  margin-right: 116px;
+  margin-left: 110px;
+  font-family: Mulish;
+  font-weight: 400;
+  font-size: 19px;
+  line-height: 30px;
+  letter-spacing: 0%;
+  color: #fff;
+  margin-bottom: 92px;
+  margin-top: 77px;
+}
+
+.hero1-content {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.hr {
+    width: 56px;
+    height: 2px;
+    background-color: white;
+    border: none;
+    margin: 0 auto 30px;
+}
+
+.hr:hover {
+  width: 56px;
+  height: 2px;
+  background: linear-gradient(208.18deg, #67c3f3 9.05%, #5a98f2 76.74%);
+}
